@@ -1,0 +1,22 @@
+PURCHASE ORDER - RUSH
+
+PO#: PO-2026-0161
+Date: 03/21/2026
+Supplier: Acme Industrial
+Address: 1200 Commerce Blvd, Austin TX 78701
+
+Buyer: James Reed / Meridian Manufacturing LLC
+Ship To: 500 Factory Rd, Dallas, TX 75201
+Terms: Net 30
+NEED BY: 03/24/2026 (2 business days)
+
+#, Description, Qty, Unit, Unit Price, Total, Code
+1, Industrial Welding Kit Pro, 5, EA, 349.99, 1749.95, IND-WLD-100
+2, Heavy Duty Work Gloves XL, 100, EA, 18.50, 1850.00,
+
+Subtotal: $3,599.95
+Rush surcharge (15%): $540.00
+Tax (8.25%): $341.55
+TOTAL: $4,481.50
+
+** EMERGENCY ORDER ** Production line 3 down. Authorize rush delivery fees. Contact James at ext 3305.

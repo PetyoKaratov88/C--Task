@@ -1,0 +1,21 @@
+Purchase Order
+PO Number,PO-2026-0130
+Date,2026-03-21
+Supplier,Pacific Raw Materials
+Supplier Address,"3400 Harbor Way, Long Beach, CA 90802"
+Buyer,Sarah Johnson
+Buyer Company,Meridian Manufacturing LLC
+Ship To,"500 Factory Rd, Dallas, TX 75201"
+Payment Terms,Net 30
+Delivery Date,2026-04-15
+
+Line Items
+Item #,Description,Qty,Unit,Unit Price,Total,Product Code
+1,Stainless Steel Sheet 4x8 ft,200,SH,185.00,37000.00,RAW-STL-400
+2,Aluminum Rod 1in Diameter,800,FT,22.30,17840.00,RAW-ALU-401
+
+Subtotal,54840.00
+Tax (8.25%),4524.30
+Total,59364.30
+
+Notes: Large order for Q2-Q3 production ramp. Request VP approval per procurement policy.

@@ -1,0 +1,21 @@
+Purchase Order
+PO Number,PO-2026-0155
+Date,2026-03-21
+Supplier,Acme Industrial Supply
+Supplier Address,"1200 Commerce Blvd, Austin, TX 78701"
+Buyer,Karen Wright
+Buyer Company,Meridian Manufacturing LLC
+Ship To,"500 Factory Rd, Dallas, TX 75201"
+Payment Terms,Net 30
+Delivery Date,2026-04-08
+
+Line Items
+Item #,Description,Qty,Unit,Unit Price,Total,Product Code
+1,Industrial Welding Kit Pro,10,EA,399.99,3999.90,IND-WLD-100
+2,Safety Helmet Class A,50,EA,52.00,2600.00,IND-PPE-200
+
+Subtotal,6599.90
+Tax (8.25%),544.49
+Total,7144.39
+
+Notes: Supplier advised of price increase effective Q2. Please verify against current catalog pricing.

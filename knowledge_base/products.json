@@ -1,0 +1,112 @@
+[
+  {
+    "code": "IND-WLD-100",
+    "name": "Industrial Welding Kit Pro",
+    "category": "industrial_equipment",
+    "supplier_id": "SUP-001",
+    "unit_price": 349.99,
+    "unit": "EA",
+    "min_order": 1,
+    "max_order": 50,
+    "lead_time_days": 7
+  },
+  {
+    "code": "IND-PPE-200",
+    "name": "Safety Helmet Class A",
+    "category": "industrial_equipment",
+    "supplier_id": "SUP-001",
+    "unit_price": 45.00,
+    "unit": "EA",
+    "min_order": 10,
+    "max_order": 500,
+    "lead_time_days": 3
+  },
+  {
+    "code": "ELC-MCU-300",
+    "name": "ARM Cortex-M4 Microcontroller Board",
+    "category": "electronics_components",
+    "supplier_id": "SUP-002",
+    "unit_price": 28.50,
+    "unit": "EA",
+    "min_order": 25,
+    "max_order": 10000,
+    "lead_time_days": 14
+  },
+  {
+    "code": "ELC-CAP-301",
+    "name": "Ceramic Capacitor 100uF Pack",
+    "category": "electronics_components",
+    "supplier_id": "SUP-002",
+    "unit_price": 12.75,
+    "unit": "PK",
+    "min_order": 100,
+    "max_order": 50000,
+    "lead_time_days": 10
+  },
+  {
+    "code": "RAW-STL-400",
+    "name": "Stainless Steel Sheet 4x8 ft",
+    "category": "raw_materials",
+    "supplier_id": "SUP-003",
+    "unit_price": 185.00,
+    "unit": "SH",
+    "min_order": 5,
+    "max_order": 200,
+    "lead_time_days": 5
+  },
+  {
+    "code": "RAW-ALU-401",
+    "name": "Aluminum Rod 1in Diameter",
+    "category": "raw_materials",
+    "supplier_id": "SUP-003",
+    "unit_price": 22.30,
+    "unit": "FT",
+    "min_order": 20,
+    "max_order": 1000,
+    "lead_time_days": 4
+  },
+  {
+    "code": "OFF-PPR-500",
+    "name": "A4 Copy Paper Premium 5000 Sheets",
+    "category": "office_supplies",
+    "supplier_id": "SUP-004",
+    "unit_price": 42.99,
+    "unit": "BX",
+    "min_order": 1,
+    "max_order": 100,
+    "lead_time_days": 2
+  },
+  {
+    "code": "OFF-TNR-501",
+    "name": "Laser Printer Toner Black HP Compatible",
+    "category": "office_supplies",
+    "supplier_id": "SUP-004",
+    "unit_price": 89.99,
+    "unit": "EA",
+    "min_order": 1,
+    "max_order": 50,
+    "lead_time_days": 3
+  },
+  {
+    "code": "CON-LBR-600",
+    "name": "Structural Lumber 2x4x8",
+    "category": "construction_materials",
+    "supplier_id": "SUP-006",
+    "unit_price": 8.50,
+    "unit": "PC",
+    "min_order": 50,
+    "max_order": 5000,
+    "lead_time_days": 3
+  },
+  {
+    "code": "CON-INS-601",
+    "name": "Eco Insulation Roll R-30",
+    "category": "construction_materials",
+    "supplier_id": "SUP-006",
+    "unit_price": 67.00,
+    "unit": "RL",
+    "min_order": 10,
+    "max_order": 500,
+    "lead_time_days": 5
+  }
+]

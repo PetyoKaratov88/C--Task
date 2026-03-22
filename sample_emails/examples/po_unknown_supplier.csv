@@ -1,0 +1,22 @@
+Purchase Order
+PO Number,PO-2026-0142
+Date,2026-03-21
+Supplier,Midwest Fasteners Inc.
+Supplier Address,"4400 Oak St, Indianapolis, IN 46201"
+Buyer,Tom Martinez
+Buyer Company,Meridian Manufacturing LLC
+Ship To,"500 Factory Rd, Dallas, TX 75201"
+Payment Terms,Net 30
+Delivery Date,2026-04-05
+
+Line Items
+Item #,Description,Qty,Unit,Unit Price,Total,Product Code
+1,Hex Bolt M10x50 Grade 8.8,2000,EA,0.45,900.00,
+2,Lock Washer M10 Zinc Plated,2000,EA,0.12,240.00,
+3,Hex Nut M10 Grade 8,2000,EA,0.18,360.00,
+
+Subtotal,1500.00
+Tax (8.25%),123.75
+Total,1623.75
+
+Notes: Trial order from new vendor. Please flag for supplier onboarding review.

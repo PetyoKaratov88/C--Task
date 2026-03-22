@@ -1,0 +1,21 @@
+Purchase Order
+PO Number,PO-2026-0123
+Date,2026-03-21
+Supplier,GreenBuild Materials
+Supplier Address,"210 Eco Lane, Portland, OR 97201"
+Buyer,Mike Torres
+Buyer Company,Meridian Manufacturing LLC
+Ship To,"750 Industrial Pkwy, Dallas, TX 75220"
+Payment Terms,Net 30
+Delivery Date,2026-04-07
+
+Line Items
+Item #,Description,Qty,Unit,Unit Price,Total,Product Code
+1,Structural Lumber 2x4x8,500,PC,8.50,4250.00,CON-LBR-600
+2,Eco Insulation Roll R-30,40,RL,67.00,2680.00,CON-INS-601
+
+Subtotal,6930.00
+Tax (8.25%),571.73
+Total,7501.73
+
+Notes: Warehouse expansion project. Delivery to site B loading dock. Building code ref #DBC-2026-TX-4412.

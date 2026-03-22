@@ -1,0 +1,21 @@
+Purchase Order
+PO Number,PO-2026-0089
+Date,2026-03-21
+Supplier,TechParts Global Inc.
+Supplier Address,"880 Innovation Dr, San Jose, CA 95134"
+Buyer,Li Chen
+Buyer Company,Meridian Manufacturing LLC
+Ship To,"500 Factory Rd, Dallas, TX 75201"
+Payment Terms,Net 45
+Delivery Date,2026-04-10
+
+Line Items
+Item #,Description,Qty,Unit,Unit Price,Total,Product Code
+1,ARM Cortex-M4 Microcontroller Board,200,EA,28.50,5700.00,ELC-MCU-300
+2,Ceramic Capacitor 100uF Pack,500,PK,12.75,6375.00,ELC-CAP-301
+
+Subtotal,12075.00
+Tax (8.25%),996.19
+Total,13071.19
+
+Notes: Standard order. Delivery to electronics lab, Building C.

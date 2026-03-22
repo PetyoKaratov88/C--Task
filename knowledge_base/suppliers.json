@@ -1,0 +1,75 @@
+[
+  {
+    "id": "SUP-001",
+    "name": "Acme Industrial Supply",
+    "aliases": ["Acme Industrial", "Acme Ind. Supply", "ACME"],
+    "address": "1200 Commerce Blvd, Austin, TX 78701",
+    "contact": "orders@acmeindustrial.com",
+    "status": "approved",
+    "payment_terms": "Net 30",
+    "category": "industrial_equipment",
+    "credit_limit": 50000,
+    "rating": "A"
+  },
+  {
+    "id": "SUP-002",
+    "name": "TechParts Global",
+    "aliases": ["TechParts", "Tech Parts Global Inc.", "TPG"],
+    "address": "880 Innovation Dr, San Jose, CA 95134",
+    "contact": "sales@techpartsglobal.com",
+    "status": "approved",
+    "payment_terms": "Net 45",
+    "category": "electronics_components",
+    "credit_limit": 75000,
+    "rating": "A+"
+  },
+  {
+    "id": "SUP-003",
+    "name": "Pacific Raw Materials",
+    "aliases": ["Pacific RM", "PRM", "Pacific Raw"],
+    "address": "3400 Harbor Way, Long Beach, CA 90802",
+    "contact": "purchasing@pacificraw.com",
+    "status": "approved",
+    "payment_terms": "Net 30",
+    "category": "raw_materials",
+    "credit_limit": 100000,
+    "rating": "A"
+  },
+  {
+    "id": "SUP-004",
+    "name": "Office Essentials Co",
+    "aliases": ["Office Essentials", "OEC", "OfficeEss"],
+    "address": "550 Business Park Rd, Chicago, IL 60601",
+    "contact": "orders@officeessentials.com",
+    "status": "approved",
+    "payment_terms": "Net 15",
+    "category": "office_supplies",
+    "credit_limit": 15000,
+    "rating": "B+"
+  },
+  {
+    "id": "SUP-005",
+    "name": "Redline Logistics Parts",
+    "aliases": ["Redline", "Redline LP", "RLP"],
+    "address": "9100 Freight Ave, Memphis, TN 38118",
+    "contact": "parts@redlinelogistics.com",
+    "status": "suspended",
+    "payment_terms": "Prepaid",
+    "category": "logistics_parts",
+    "credit_limit": 0,
+    "rating": "D",
+    "suspension_reason": "Quality issues reported Q3 2025, pending audit"
+  },
+  {
+    "id": "SUP-006",
+    "name": "GreenBuild Materials",
+    "aliases": ["GreenBuild", "GB Materials", "GBM"],
+    "address": "210 Eco Lane, Portland, OR 97201",
+    "contact": "supply@greenbuild.com",
+    "status": "approved",
+    "payment_terms": "Net 30",
+    "category": "construction_materials",
+    "credit_limit": 60000,
+    "rating": "A"
+  }
+]
